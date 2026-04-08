@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Crossy Chicken</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="shell">
+    <section class="hero-panel">
+      <div class="title-wrap">
+        <p class="eyebrow">Arcade Demo</p>
+        <h1>Crossy Chicken</h1>
+        <p class="subtitle">Cross the roads, ride the logs, and score as many points as you can without getting hit.</p>
+      </div>
+
+      <div class="hud-card">
+        <div class="hud-stat">
+          <span class="hud-label">Score</span>
+          <strong id="score">0</strong>
+        </div>
+        <div class="hud-stat">
+          <span class="hud-label">Best</span>
+          <strong id="best-score">0</strong>
+        </div>
+        <div class="buddy-card">
+          <img src="images/ChatGPT Image Apr 8, 2026, 09_28_09 AM.png" alt="Buddy chicken">
+          <p>Reach as many rows as possible and guide your bird safely across the map.</p>
+        </div>
+        <div class="skin-picker">
+          <span class="hud-label">Skin</span>
+          <div class="skin-options">
+            <button class="skin-button active" type="button" data-skin="chicken">
+              <img src="images/ChatGPT Image Apr 8, 2026, 08_57_06 AM.png" alt="Chicken skin">
+              <span>Chicken</span>
+            </button>
+            <button class="skin-button" type="button" data-skin="duck">
+              <img src="images/ChatGPT Image Apr 8, 2026, 09_28_09 AM.png" alt="Duck skin">
+              <span>Duck</span>
+            </button>
+            <button class="skin-button" type="button" data-skin="pigeon">
+              <img src="images/ChatGPT Image Apr 8, 2026, 09_34_47 AM.png" alt="Pigeon skin">
+              <span>Pigeon</span>
+            </button>
+            <button class="skin-button" type="button" data-skin="chick">
+              <img src="images/ChatGPT Image Apr 8, 2026, 09_51_59 AM.png" alt="Chick skin">
+              <span>Chick</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="game-panel">
+      <div class="game-frame">
+        <div class="lane-markers" id="lane-markers" aria-hidden="true"></div>
+        <div id="game-board" class="game-board" aria-label="Game board"></div>
+        <div id="overlay" class="overlay hidden">
+          <div class="overlay-card">
+            <img src="images/ChatGPT Image Apr 8, 2026, 08_57_06 AM.png" alt="Chicken player">
+            <h2 id="overlay-title">Start Game</h2>
+            <p id="overlay-message">Press Start to begin your crossing.</p>
+            <button id="start-button" type="button">Start</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="controls-panel">
+        <div class="instructions">
+          <h2>Controls</h2>
+          <p>Use <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> or the arrow keys. On mobile, use the buttons below.</p>
+        </div>
+        <div class="touch-controls">
+          <button type="button" data-move="up">Up</button>
+          <div class="touch-row">
+            <button type="button" data-move="left">Left</button>
+            <button type="button" data-move="down">Down</button>
+            <button type="button" data-move="right">Right</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
